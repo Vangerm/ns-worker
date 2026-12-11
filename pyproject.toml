@@ -1,0 +1,17 @@
+[project]
+name = "ns-worker"
+version = "1.0.0"
+description = "Воркер фоновых задач: NATS JetStream, планировщик, параллельный опрос площадок"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 90
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
